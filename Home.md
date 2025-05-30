@@ -4,7 +4,7 @@ Welcome to the VS Code Download and Setup Guide. This wiki provides step-by-step
 
 ### Installing VS Code on Windows
 1. Download the Installer
-Go to the official website: `**https://code.visualstudio.com/**`
+Go to the official website: `https://code.visualstudio.com/`
 
 Click on the "Download for Windows" button.
 
